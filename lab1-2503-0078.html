@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>美丽校园—春华</title>
+    <style>
+        /* 全局样式：统一字体，优化阅读体验 */
+        body {
+            font-family: "微软雅黑", Arial, sans-serif;
+            line-height: 1.8;
+            margin: 0 auto;
+            max-width: 1200px;
+            padding: 20px;
+        }
+        /* 图片容器样式：满足div宽高220px，左留白50px，横排 */
+        .img-box {
+            width: 220px;
+            height: 220px;
+            margin-left: 50px; /* 左边留白50px */
+            margin-right: 20px; /* 图片之间的间距，实现均匀横排 */
+            float: left; /* 左浮动，实现横排 */
+            overflow: hidden; /* 防止图片溢出容器 */
+        }
+        /* 图片样式：自适应容器，不变形 */
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* 清除浮动，避免影响后续布局 */
+        .clearfix::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+        /* 锚点导航样式：美化跳转链接 */
+        .nav {
+            margin: 20px 0;
+            padding: 10px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+        }
+        .nav a {
+            margin-right: 30px;
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        .nav a:hover {
+            color: #3498db;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- 1. 一级标题：页面主标题 -->
+    <h1>美丽校园—春华</h1>
+    <!-- 2. 二级标题：作者信息 -->
+    <h2>作者：郭世权 班级：计本2503 学号：20252200078</h2>
+    <!-- 3. 水平线：分割二级和三级标题 -->
+    <hr>
+
+    <!-- 4. 锚点导航：实现页内跳转（满足<a>标签要求） -->
+    <div class="nav">
+        <a href="#nature">跳转到「自然风光」</a>
+        <a href="#culture">跳转到「人文景观」</a>
+    </div>
+
+    <!-- 5. 三级标题1：自然风光（加id，用于锚点跳转） -->
+    <h3 id="nature">自然风光</h3>
+    <!-- 6. 散文体介绍：分段，每段≥300字，用<br>换行，&nbsp;加空格 -->
+    <p>
+        &nbsp;&nbsp;&nbsp;&nbsp;当春风拂过校园的每一寸土地，沉睡了一整个冬天的生机便在刹那间苏醒。清晨的阳光穿过教学楼前的香樟树，在地面投下细碎的光影，风里带着青草和泥土的芬芳，混着不远处樱花树飘来的清甜，让人忍不住深吸一口气，把整个春天都装进心里。沿着主路往前走，道路两旁的玉兰花早已缀满枝头，洁白的花瓣像一只只振翅欲飞的白鸽，在阳光下泛着柔和的光泽；不远处的人工湖畔，柳树抽出了嫩黄的新芽，柔软的枝条垂在水面上，随着微风轻轻摇曳，惊起一圈圈细碎的涟漪，湖里的锦鲤在水中自在游弋，偶尔跃出水面，溅起的水珠在阳光下闪着晶莹的光。
+        <br><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;午后的校园更是温柔，图书馆前的草坪上，三三两两的同学捧着书坐在长椅上，阳光洒在书页上，也洒在年轻的笑脸上。不远处的樱花林里，粉白色的花瓣簌簌落下，铺成一条浪漫的花径，风吹过的时候，花瓣漫天飞舞，像是一场永不落幕的春日盛宴。操场边的迎春花早已开得热烈，明黄色的花朵缀满藤蔓，沿着围栏一路蔓延，把整个校园都染成了温暖的颜色。傍晚时分，夕阳把天空染成橘红色，教学楼的玻璃反射着落日的余晖，整个校园都笼罩在一层温柔的光晕里，连空气都变得慵懒而惬意。
+    </p>
+
+    <!-- 7. 三级标题2：人文景观（加id，用于锚点跳转） -->
+    <h3 id="culture">人文景观</h3>
+    <!-- 8. 无序列表：至少3个名称 -->
+    <ul>
+        <li>图书馆：校园的知识殿堂，藏着无数的书籍与梦想</li>
+        <li>校训石：镌刻着学校的精神内核，见证着一代代学子的成长</li>
+        <li>体育馆：充满活力的运动天地，承载着青春的汗水与呐喊</li>
+        <li>校史馆：记录着学校的发展历程，传承着深厚的文化底蕴</li>
+    </ul>
+
+    <!-- 9. 图片展示区：div容器，宽高220px，左留白50px，至少3张图横排 -->
+    <h3>校园春景实拍</h3>
+    <div class="clearfix">
+        <!-- 图片容器1 -->
+        <div class="img-box">
+            <!-- 替换成你自己的校园图片路径，本地测试用相对路径，GitHub用仓库内路径 -->
+            <img src="1.jpg" alt="校园樱花">
+        </div>
+        <!-- 图片容器2 -->
+        <div class="img-box">
+            <img src="2.jpg" alt="校园湖畔">
+        </div>
+        <!-- 图片容器3 -->
+        <div class="img-box">
+            <img src="3.jpg" alt="校园教学楼">
+        </div>
+    </div>
+
+    <!-- 10. 补充换行、空格等标签，满足综合运用要求 -->
+    <br><br>
+    <p>&nbsp;&nbsp;&nbsp;&nbsp</p>
+</body>
+</html>
